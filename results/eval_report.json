@@ -1,0 +1,19 @@
+{
+  "prompt_version": "v2",
+  "model": "gpt-4.1-mini",
+  "passed": false,
+  "reasons": [
+    "wrong numbers: 3",
+    "cost per question up 571%",
+    "p95 up 81%"
+  ],
+  "summary": {
+    "requests": 20,
+    "errors": 0,
+    "error_rate_pct": 0.0,
+    "p95_ms": 2367,
+    "cost_total_usd": 0.0119,
+    "cost_per_question_usd": 0.000597,
+    "wrong_numbers": 3
+  }
+}
